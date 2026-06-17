@@ -1,0 +1,193 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family: Arial, sans-serif;
+background:linear-gradient(to bottom,#f1f8e9,#ffffff);
+color:#333;
+}
+
+header{
+    background: linear-gradient(
+    90deg,
+    #1b5e20,
+    #4caf50,
+    #81c784
+    );
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-weight:bold;
+padding:8px 12px;
+border-radius:8px;
+transition:0.3s;
+}
+
+nav a:hover
+
+.banner{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url("banner.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.banner-texto{
+color:white;
+}
+
+.banner h2{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.banner p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.botao{
+background:#ffeb3b;
+color:#2e7d32;
+text-decoration:none;
+padding:12px 24px;
+border-radius:30px;
+font-weight:bold;
+}
+
+.sobre,
+.processo,
+.beneficios,
+.impactos,
+.curiosidade,
+.conclusao{
+padding:70px 10%;
+text-align:center;
+}
+
+.sobre{
+background:#f1f8e9;
+}
+
+.processo{
+    background:#fff3e0;
+
+}
+
+.beneficios{
+    background:#fffde7;
+}
+
+.impactos{
+    background:#e3f2fd;
+}
+
+.curiosidade{
+    background:#f3e5f5;
+}
+
+.conclusao{
+    background:#fce4ec;
+}
+
+h2{
+    color:#1b5e20;
+    margin-bottom:25px;
+    font-size:38px;
+    text-shadow:1px 1px 3px rgba(0,0,0,0.15);
+}
+
+.imagem-secao{
+    width:85%;
+    max-width:800px;
+
+    border-radius:25px;
+
+    border:5px solid white;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.25);
+
+    margin:30px auto;
+
+    display:block;
+
+    transition:0.4s;
+}
+
+.passos,
+.container-cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.passo,
+.card{
+width:280px;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.passo:hover,
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3,
+.passo h3{
+color:#558b2f;
+margin-bottom:10px;
+}
+
+footer{
+background:#5d4037;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+footer h2{
+color:white;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+text-align:center;
+}
+
+.banner h2{
+font-size:35px;
+}
+
+.banner p{
+font-size:18px;
+}
+
+}
